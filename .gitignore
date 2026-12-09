@@ -4,3 +4,5 @@ reports/
 __pycache__/
 *.log
 .DS_Store
+live-audit/
+deliverables/
