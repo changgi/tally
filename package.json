@@ -1,0 +1,16 @@
+{
+  "name": "tally",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Tally — 생산현황 대장의 생산연도·등록일·건수·유형·보존기간·정리를 여덟 신호로 판정하고 5월 31일 전에 고칠 철을 짚습니다. (KO/EN, 전송 0)",
+  "license": "MIT",
+  "scripts": {
+    "test": "vitest run --pool=forks",
+    "e2e": "python3 scripts/e2e_check.py",
+    "check": "python3 harness/check.py"
+  },
+  "devDependencies": {
+    "vitest": "^2.1.9"
+  }
+}

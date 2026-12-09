@@ -1,0 +1,22 @@
+{
+  "name": "Tally",
+  "short_name": "Tally",
+  "description": "생산현황 대장의 생산연도·등록일·건수·유형·보존기간·정리를 여덟 신호로 판정하고 5월 31일 전에 고칠 철을 짚습니다.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f1f0e8",
+  "theme_color": "#234a38",
+  "lang": "ko",
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
